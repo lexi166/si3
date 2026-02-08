@@ -1,0 +1,136 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Última Hora: Te Tengo Algo Que Decirte</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="desktop">
+        <div class="ventana">
+            <div class="barra">
+                <span>Noticias 2003 · Ventana Principal</span>
+                <div class="barra-botones">
+                    <span class="btn"></span>
+                    <span class="btn"></span>
+                    <span class="btn"></span>
+                </div>
+            </div>
+
+            <div class="contenido">
+                <div class="ticker">EL SOL ES UNA ESTRELLA?: obvio si</div>
+                <h1>ÚLTIMA HORA: HAY ALGUIEN QUE AMO DEMASIADO</h1>
+                <p class="ia-prompt">
+                    He detectado un patrón emocional fuera de lo común.
+                    Los datos indican nervios, ilusión, sonrisas involuntarias y pensamientos constantes dirigidos a una sola persona.
+                    ¿Quieres que añada algo más al artículo o prefieres que procese sentimientos que ya no se pueden ocultar?
+                </p>
+                <p class="subtitulo">Edición especial · 08 de febrero de 2026 · Corazón en línea</p>
+
+                <p class="destacado">
+                    Este no es un reporte cualquiera, es una confesión disfrazada de noticia.
+                    Desde hace un tiempito hay alguien que cambia completamente mis días, alguien que sin darse cuenta hace que todo se sienta más ligero y más real. Cada vez que pienso en ella, siento esa mezcla rara entre calma y emoción que no se puede explicar fácil, pero que se reconoce al instante.
+                </p>
+                <p class="destacado">
+                    Esta página existe porque hay sentimientos que ya no caben solo en la cabeza. Existe porque cuando te veo, todo cobra sentido, y porque quería decirlo de una forma diferente, sincera y sin rodeos.
+                </p>
+
+                <div class="nota">
+                    <div class="etiqueta">EXCLUSIVA</div>
+                    <p>
+                        Este primer fragmento fue generado con ayuda de inteligencia artificial.
+                        La IA analizó patrones, coincidencias, sonrisas frecuentes y una constante: una persona llamada Alondra (la mas hermosa, bella de este mundo) aparece como el centro de todo.
+                        Conclusión del sistema: los sentimientos son reales, intensos y no simulados.
+                    </p>
+                    <p>
+                        Ahora sí, esto ya no es de una ia, esto es completamente mío.
+                    </p>
+                    <p>
+                        Alondra, te amo muchísimo &lt;3.
+                        Y no es algo que digo a la ligera. Te amo por quien eres, por cómo piensas, por cómo hablas, por tu forma de ser tan natural y tan tú. Me gustas porque eres bonita, hermosa, pero sobre todo porque tu personalidad hace que todo lo demás sea aún más especial. No es solo lo que se ve, es lo que transmites, lo que haces sentir, lo que provocas sin intentarlo.
+                    </p>
+                    <p>
+                        Me gusta cómo eres conmigo. Me gusta que tengamos tantas cosas en común, que podamos coincidir en gustos, ideas y formas de ver la vida, como si el algoritmo hubiera hecho bien su trabajo… tipo Rubius cuando dice que todo pasa por algo. Contigo todo se siente así, como una coincidencia demasiado perfecta para ser casualidad.
+                    </p>
+                    <p>
+                        Quiero que seas mi novia porque no solo me gustas, sino porque me importas. Porque me imagino compartiendo más momentos contigo, más risas, más conversaciones largas, más recuerdos. Porque no quiero quedarme con el “qué hubiera pasado”, prefiero decir lo que siento y ser honesto, por eso estoy escribiendo esto para decirte que te amo muchísimo y que me encantaría ser que fuéramos algo mas que amigos pero no de aquí a poco tiempo si no que esto dure y dure un montón, yo me voy a esforzar si tu lo decides para que nuestra relación sea larga y duradera te amo muchísimo mi vida y si te amo y nunca me voy a cansar de recordártelo.
+                    </p>
+                    <p>
+                        te gustaria saber cuanto? … pues Te amo desde cero hasta el infinito, sin límites y sin excepción. (jaja chiste matemático salu2)
+                    </p>
+                    <p>
+                        Esto no es una noticia falsa ni un titular exagerado. Es lo más real que he escrito.
+                        Si estás leyendo esto, es porque quería que supieras que te amo &lt;3 y que me encantaría que fueras mi novia. te amo mi amor &lt;3
+                    </p>
+                </div>
+
+                <div class="acciones">
+                    <button>Leer más</button>
+                    <button>Guardar en favoritos</button>
+                    <button>Responder</button>
+                </div>
+
+                <div class="pregunta" id="pregunta">
+                    <h2>¿Quieres ser mi novia?</h2>
+                    <div class="botones-pregunta">
+                        <button id="btn-si">Sí</button>
+                        <button id="btn-no">No</button>
+                    </div>
+                    <div class="celebracion" id="celebracion"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="barra-tareas">
+            <div class="inicio">Inicio</div>
+            <div class="tarea activa">Noticias 2003</div>
+            <div class="reloj">21:05</div>
+        </div>
+    </div>
+
+    <script>
+        const btnNo = document.getElementById("btn-no");
+        const btnSi = document.getElementById("btn-si");
+        const area = document.getElementById("pregunta");
+        const celebracion = document.getElementById("celebracion");
+
+        function moverNo() {
+            const areaRect = area.getBoundingClientRect();
+            const btnRect = btnNo.getBoundingClientRect();
+            const maxX = areaRect.width - btnRect.width - 12;
+            const maxY = areaRect.height - btnRect.height - 12;
+            const x = Math.max(0, Math.random() * maxX);
+            const y = Math.max(0, Math.random() * maxY);
+            btnNo.style.left = `${x}px`;
+            btnNo.style.top = `${y}px`;
+        }
+
+        btnNo.addEventListener("mouseenter", moverNo);
+        btnNo.addEventListener("click", moverNo);
+
+        btnSi.addEventListener("click", () => {
+            celebracion.classList.add("activa");
+            celebracion.innerHTML = "";
+            for (let i = 0; i < 40; i += 1) {
+                const conf = document.createElement("span");
+                conf.className = "confeti";
+                conf.style.left = `${Math.random() * 100}%`;
+                conf.style.animationDelay = `${Math.random() * 0.5}s`;
+                conf.style.background = i % 2 === 0 ? "#ff5fbf" : "#00f0ff";
+                celebracion.appendChild(conf);
+            }
+            for (let i = 0; i < 18; i += 1) {
+                const heart = document.createElement("span");
+                heart.className = "corazon";
+                heart.style.left = `${Math.random() * 100}%`;
+                heart.style.animationDelay = `${Math.random() * 0.6}s`;
+                celebracion.appendChild(heart);
+            }
+            alert("Estaré esperando tu respuesta");
+        });
+
+        window.addEventListener("load", moverNo);
+    </script>
+</body>
+</html>
